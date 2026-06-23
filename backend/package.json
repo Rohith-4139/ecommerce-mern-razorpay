@@ -1,0 +1,12 @@
+
+{
+  "name":"backend",
+  "main":"server.js",
+  "dependencies":{
+    "express":"^5.0.0",
+    "mongoose":"^8.0.0",
+    "cors":"^2.8.5",
+    "dotenv":"^16.0.0",
+    "razorpay":"^2.9.0"
+  }
+}
